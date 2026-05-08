@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bjvoj23p1nnct"]
+
+[node name="Node2D" type="Node2D" unique_id=196859759]
+
+[node name="MainUI" type="CanvasLayer" parent="." unique_id=491866821]
+
+[node name="TopLeft" type="HBoxContainer" parent="MainUI" unique_id=528480160]
+offset_right = 1001.0
+offset_bottom = 319.0
+
+[node name="Avatar" type="TextureRect" parent="MainUI/TopLeft" unique_id=1690165901]
+layout_mode = 2
+
+[node name="Level & Money labels" type="VBoxContainer" parent="MainUI/TopLeft" unique_id=888402256]
+layout_mode = 2
+
+[node name="FarmGrid" type="GridContainer" parent="MainUI" unique_id=1718806299]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Plot1" type="TextureButton" parent="MainUI/FarmGrid" unique_id=897713117]
+layout_mode = 2
+
+[node name="Plot6" type="TextureButton" parent="MainUI/FarmGrid" unique_id=153027763]
+layout_mode = 2
+
+[node name="Plot5" type="TextureButton" parent="MainUI/FarmGrid" unique_id=393672262]
+layout_mode = 2
+
+[node name="Plot4" type="TextureButton" parent="MainUI/FarmGrid" unique_id=342665685]
+layout_mode = 2
+
+[node name="Plot3" type="TextureButton" parent="MainUI/FarmGrid" unique_id=392398264]
+layout_mode = 2
+
+[node name="Plot2" type="TextureButton" parent="MainUI/FarmGrid" unique_id=1812785224]
+layout_mode = 2
+
+[node name="RightActions" type="VBoxContainer" parent="MainUI" unique_id=337331133]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BottomNav" type="HBoxContainer" parent="MainUI" unique_id=614572830]
+offset_right = 40.0
+offset_bottom = 40.0
